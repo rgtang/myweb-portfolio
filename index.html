@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Developer | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-text">DEV</span>
+                <span class="logo-dot">.</span>
+            </div>
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#social">Social</a>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <section class="hero">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Frontend Developer</span>
+                        <span class="typing-cursor">|</span>
+                    </h1>
+                    <p class="hero-subtitle">Crafting digital experiences with clean code and modern design.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Vue.js</span>
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="glowing-orb"></div>
+                    <div class="code-snippet">
+                        <pre><code class="language-javascript">// Passion for clean code
+function buildExperience() {
+  const creativity = 'endless';
+  const precision = 'pixel-perfect';
+  return { creativity, precision };
+}</code></pre>
+                    </div>
+                    <!-- Image placeholder for右上角还没完善的代码模块 -->
+                    <div class="code-module-image">
+                        <div class="image-container">
+                            <img src="E:\myweb\4a412d0f-d45a-4423-8382-abbcefa9eb26.jpeg.a.jpeg" alt="Your Image" class="module-image" id="codeModuleImage">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                                <p>Replace with your image</p>
+                                <small>Edit src attribute in HTML</small>
+                            </div>
+                        </div>
+                        <div class="image-instructions">
+                            <p><i class="fas fa-info-circle"></i> To add your image: Replace "your-image.jpg" with your image filename</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="section about-section">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Hello! I'm a passionate frontend developer with <span class="highlight">5+ years</span> of experience building responsive, user-friendly web applications.</p>
+                        <p>I specialize in modern JavaScript frameworks and have a keen eye for design details. My approach combines technical expertise with creative problem-solving to deliver exceptional digital products.</p>
+                        <p>I believe in writing maintainable, scalable code and staying up-to-date with the latest web technologies and best practices.</p>
+                        <div class="experience-stats">
+                            <div class="stat">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">Projects</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">Satisfaction</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">24/7</div>
+                                <div class="stat-label">Code Enthusiast</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="circular-visual">
+                            <div class="circle"></div>
+                            <div class="circle"></div>
+                            <div class="circle"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section contact-section">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 class="contact-title">Email</h3>
+                                <a href="mailto:hello@example.dev" class="contact-link">hello@example.dev</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 class="contact-title">GitHub</h3>
+                                <a href="https://github.com/username" target="_blank" class="contact-link">github.com/username</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 class="contact-title">LinkedIn</h3>
+                                <a href="https://linkedin.com/in/username" target="_blank" class="contact-link">linkedin.com/in/username</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 class="contact-title">Location</h3>
+                                <p class="contact-text">San Francisco, CA</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3 class="form-title">Send a Message</h3>
+                        <form id="messageForm">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Your Message" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <section id="social" class="section qr-section">
+                <h2 class="section-title">Connect & QR Code</h2>
+                <div class="qr-content">
+                    <div class="qr-card">
+                        <div class="qr-code">
+                            <!-- QR code image -->
+                            <div class="qr-image-container">
+                                <img src="qrcode.png" alt="QR Code" class="qr-image">
+                                <div class="qr-image-overlay">
+                                    <i class="fas fa-qrcode"></i>
+                                </div>
+                            </div>
+                            <div class="qr-text">Scan to connect</div>
+                        </div>
+                        <div class="qr-info">
+                            <h3 class="qr-title">Quick Connect</h3>
+                            <p class="qr-description">Scan this QR code to save my contact information or visit my portfolio directly.</p>
+                            <div class="qr-links">
+                                <a href="#" class="qr-link">
+                                    <i class="fas fa-download"></i> Download vCard
+                                </a>
+                                <a href="#" class="qr-link">
+                                    <i class="fas fa-external-link-alt"></i> Portfolio Link
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <h3 class="social-title">Follow Me</h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-codepen"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-dribbble"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-medium"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-dev"></i>
+                            </a>
+                        </div>
+                        <p class="social-text">I share insights about frontend development, UX design, and web technologies.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p class="copyright">© 2023 Frontend Developer. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
